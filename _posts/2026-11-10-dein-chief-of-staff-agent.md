@@ -62,7 +62,7 @@ Auch für den XALT AI Circle mit Peter Steinberger haben wir für jeden Teilnehm
 
 **Hinweis:** Der Agent macht Vorschläge und bereitet vor. Bevor er etwas umsetzt, fragt er immer zuerst nach deiner Freigabe.
 
-Der Test des Chief of Staff ist für dich kostenlos. Dein Zugang bleibt bis \[DATUM vier Wochen ab Erhalt dieser Information\] offen. Danach wird dein Agent zurückgesetzt. Sichere deine Ergebnisse vorher über die Export-Webseite <https://www.xalt.de/ai-chief-of-staff-download/>. Die Exportfunktion in der App steht nur zur Verfügung, solange du Zugang hast.
+Der Test des Chief of Staff ist für dich kostenlos. Dein Zugang bleibt noch einige Wochen offen. Danach wird dein Agent zurückgesetzt. Sichere deine Ergebnisse vorher über die Export-Webseite <https://www.xalt.de/ai-chief-of-staff-download/>. Die Exportfunktion in der App steht nur zur Verfügung, solange du Zugang hast.
 
 **Bitte behandle die Informationen aus dem Fireside Chat weiterhin nach der Chatham House Rule: Du kannst sie nutzen und weitergeben, ohne Personen oder Unternehmen zuzuordnen.**
 
