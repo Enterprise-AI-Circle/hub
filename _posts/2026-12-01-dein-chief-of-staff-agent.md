@@ -27,19 +27,15 @@ Wir haben den Chief of Staff für den Enterprise AI Summit von IT Revolution ent
 - **Vereinfachtes Networking (Matching):** Der Agent hat passende Gesprächspartner vorgeschlagen, die zum Beispiel an ähnlichen Projekten arbeiten. Nach Freigabe durch den User hat sich der Agent dem anderen Agenten vorgestellt, die Kalender wurden miteinander abgeglichen und ein Gesprächstermin inkl. Treffpunkt innerhalb des Convention Centers vereinbart. Der Agent hat außerdem Vorschläge gemacht, wie man mit der anderen Person ins Gespräch einsteigen kann.
 
     ![Matching im Chief of Staff: vorgeschlagene Gesprächspartner](/assets/images/blog/chief-of-staff/matching.png)
-    {: loading="lazy"}
 - **Ein Plan für den Tag (Briefing):** Die Teilnehmer erhielten morgens eine Empfehlung, welche Action Items für ihre Ziele heute wichtig sind, z.B. bestimmte Personen ansprechen, Fragen klären, Vorträge besonders beachten.
 
     ![Tagesbriefing des Chief of Staff beim Enterprise AI Summit](/assets/images/blog/chief-of-staff/briefing.png)
-    {: loading="lazy"}
 - **Ein personalisiertes Ergebnis-Tagebuch:** Vorträge wurden so zusammengefasst, wie sie für den jeweiligen User relevant sind, und festgehalten, welche Erkenntnisse die Sessions für den jeweiligen User gebracht haben.
 
     ![Personalisiertes Ergebnis-Tagebuch mit zusammengefassten Vorträgen](/assets/images/blog/chief-of-staff/ergebnis-tagebuch.png)
-    {: loading="lazy"}
 - **Visualisierung & Aufbereitung innerhalb von Sekunden:** User konnten den Agenten per einfacher Chat-Kommunikation triggern, um ihre Zusammenfassungen oder jeden anderen Datensatz in Form zu bringen, zum Beispiel als Dashboard, Website, PDF oder Präsentation. Der Mensch sagt, was er braucht, der Agent baut es.
 
     ![Vom Agenten erstelltes Dashboard](/assets/images/blog/chief-of-staff/visualisierung.png)
-    {: loading="lazy"}
 
 ## Der Chief of Staff Agent für die AI Circle-Teilnehmer
 
@@ -50,11 +46,9 @@ Auch für den XALT AI Circle mit Peter Steinberger haben wir für jeden Teilnehm
 1. Du hast eine E-Mail mit deinem Zugang erhalten. Klicke darin auf den Link, darüber loggst du dich ein.
 
     ![Login über den Link in der Zugangs-E-Mail](/assets/images/blog/chief-of-staff/login.png)
-    {: loading="lazy"}
 2. Dein Profil ist bereits angelegt. Wirf einen Blick darauf und passe es an oder ergänze es, damit der Agent dich noch besser kennt.
 
     ![Profilansicht im Chief of Staff](/assets/images/blog/chief-of-staff/profil.png)
-    {: loading="lazy"}
 3. **Im Chat loslegen:** Öffne den Chat-Bereich und stelle deine erste Frage oder gib eine Anweisung. Probier z.B. Folgendes aus:
     - Vertiefe Themen vom Abend im **Chat**: Hast du etwas nicht mitbekommen oder möchtest du ein Thema genauer analysieren, bitte den Agenten um eine Zusammenfassung oder um Details mit Referenzen und Beispielen, auch mit ergänzender Web-Recherche.
     - Schau unter **Matching**, welche Teilnehmer an ähnlichen Projekten arbeiten, und nimm Kontakt auf. (Hinweis: Die automatische Terminabstimmung zwischen Agenten wie beim Summit gibt es hier nicht.)
@@ -62,11 +56,9 @@ Auch für den XALT AI Circle mit Peter Steinberger haben wir für jeden Teilnehm
     - Probiere aus, was der Agent kann: Lade eine Excel-Tabelle hoch und lass dir ein Dashboard bauen, oder erstelle aus deinen Notizen vom AI Circle ein kleines Dashboard. Er kann auch Code schreiben und eine komplette App für dich programmieren.
 
         ![Im Chat ein Dashboard aus einer Excel-Tabelle bauen lassen](/assets/images/blog/chief-of-staff/chat-dashboard.png)
-        {: loading="lazy"}
     - Bekomme Antworten auf Fragen, auf die du noch nicht gekommen bist.
 
         ![Antworten auf Fragen im Chat](/assets/images/blog/chief-of-staff/chat-antworten.png)
-        {: loading="lazy"}
 
 **Hinweis:** Der Agent macht Vorschläge und bereitet vor. Bevor er etwas umsetzt, fragt er immer zuerst nach deiner Freigabe.
 
@@ -145,7 +137,6 @@ Nein. Der Kern ist Open Source, und die KI-Modelle sind austauschbar. Du bleibst
 Du steuerst die Kosten über die Modellwahl und siehst den tatsächlichen Verbrauch laufend. Pro Agent ist ein Kostenlimit gesetzt.
 
 ![Kostenübersicht und Kostenlimit pro Agent](/assets/images/blog/chief-of-staff/kosten.png)
-{: loading="lazy"}
 
 **Wie starte ich im Unternehmen?**
 Wenn du wissen willst, wie so ein Agent in deinem Unternehmen aussehen könnte, melde dich bei Philipp Göllner oder Jürgen von Hirschheydt unter [hey@xalt.de](mailto:hey@xalt.de).
